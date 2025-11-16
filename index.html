@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Honeybliss Bake Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Honey Bliss Bakeshop</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#order">Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <h2>Welcome to my  Bake Shop</h2>
+            <p>We provide you the yummiest cookies.</p>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2>Our Delicious Cookies are:</h2>
+            <div class="image-container">
+                <img src="assets/cookie1.jpg" alt="Tasty Cookie 1" />
+                <img src="assets/cookie2.jpg" alt="Tasty Cookie 2" />
+                <img src="assets/cookie3.jpg" alt="Tasty Cookie 3" />
+            </div>
+        </section>
+
+        <!-- Order Form Section -->
+        <section id="order">
+            <h2>Pre-Order Your favourite Cookies</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required />
+
+                <fieldset>
+                    <legend>Select your favorite flavors:</legend>
+                    <label><input type="checkbox" name="flavors" value="chocolate" /> Chocolate Chip</label>
+                    <label><input type="checkbox" name="flavors" value="oatmeal" /> Oatmeal Raisin</label>
+                    <label><input type="checkbox" name="flavors" value="peanut" /> Peanut Butter</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Choose your box size:</legend>
+                    <label><input type="radio" name="boxsize" value="small" required /> Small (6 cookies)</label>
+                    <label><input type="radio" name="boxsize" value="large" /> Large (12 cookies)</label>
+                </fieldset>
+
+                <label for="delivery">Preferred delivery day:</label>
+                <select id="delivery" name="delivery" required>
+                    <option value="">Select a day</option>
+                    <option value="monday">Monday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="friday">Friday</option>
+                </select>
+
+                <label for="comments">Add comments:</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+
+                <button type="submit">Submit Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Honeybliss Bake Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>
